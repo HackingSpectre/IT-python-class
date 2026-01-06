@@ -1,0 +1,20 @@
+{
+    "students": [
+        {
+            "student_id": "S001",
+            "name": "tduciy yfif",
+            "email": "yrxyij@gmail.com",
+            "password": "123456789",
+            "registered_courses": [],
+            "purchased_components": [],
+            "balance": 0.0
+        }
+    ],
+    "courses": [],
+    "components": [],
+    "transactions": [],
+    "admin": {
+        "username": "admin",
+        "password": "admin123"
+    }
+}

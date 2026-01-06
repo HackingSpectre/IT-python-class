@@ -1,0 +1,112 @@
+{
+    "students": [
+        {
+            "student_id": "S001",
+            "name": "Hacking Spectre",
+            "email": "hackingspectre@gmail.com",
+            "password": "12345678",
+            "registered_courses": [
+                "C001"
+            ],
+            "purchased_components": [
+                {
+                    "component_id": "COMP001",
+                    "quantity": 2
+                }
+            ],
+            "balance": 50.0
+        },
+        {
+            "student_id": "S002",
+            "name": "keumen",
+            "email": "keumen@gmail.com",
+            "password": "password123",
+            "registered_courses": [],
+            "purchased_components": [],
+            "balance": 100.0
+        },
+        {
+            "student_id": "S003",
+            "name": "spectre",
+            "email": "hackingspectre@gmail.com",
+            "password": "12345678",
+            "registered_courses": [],
+            "purchased_components": [
+                {
+                    "component_id": "COMP002",
+                    "quantity": 3
+                }
+            ],
+            "balance": 15.0
+        }
+    ],
+    "courses": [
+        {
+            "course_id": "C001",
+            "name": "Python Basics",
+            "description": "Learn fundamental Python programming",
+            "fee": 50.0
+        },
+        {
+            "course_id": "C002",
+            "name": "Web Development",
+            "description": "Build websites with HTML, CSS, and JavaScript",
+            "fee": 75.0
+        }
+    ],
+    "components": [
+        {
+            "component_id": "COMP001",
+            "name": "Programming Textbook",
+            "description": "Comprehensive guide to programming",
+            "price": 25.0,
+            "quantity": 10
+        },
+        {
+            "component_id": "COMP002",
+            "name": "Arduino",
+            "description": "Standard Arduino board for electronics projects",
+            "price": 15.0,
+            "quantity": 17
+        }
+    ],
+    "transactions": [
+        {
+            "transaction_id": "T00001",
+            "student_id": "S001",
+            "type": "course_registration",
+            "item_id": "C001",
+            "amount": 50.0,
+            "date": "2023-10-15 14:30:00"
+        },
+        {
+            "transaction_id": "T00002",
+            "student_id": "S001",
+            "type": "component_purchase",
+            "item_id": "COMP001",
+            "quantity": 2,
+            "amount": 50.0,
+            "date": "2023-10-16 10:15:00"
+        },
+        {
+            "transaction_id": "T00003",
+            "student_id": "S003",
+            "type": "add_funds",
+            "amount": 60.0,
+            "date": "2025-09-01 04:53:28"
+        },
+        {
+            "transaction_id": "T00004",
+            "student_id": "S003",
+            "type": "component_purchase",
+            "item_id": "COMP002",
+            "quantity": 3,
+            "amount": 45.0,
+            "date": "2025-09-01 04:54:52"
+        }
+    ],
+    "admin": {
+        "username": "admin",
+        "password": "admin123"
+    }
+}

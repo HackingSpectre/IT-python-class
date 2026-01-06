@@ -1,0 +1,114 @@
+from collections import Counter
+import re
+
+filename = input("Enter the path to a text file: ")
+
+# open the file and read all text
+with open(filename, "r", encoding="utf-8") as f:
+    text = f.read().lower()
+
+# strip punctuation and split into words
+words = re.findall(r"[a-z']+", text)   # keep letters and apostrophes
+
+# count the words
+counts = Counter(words)
+
+# show the 10 most common
+print("\nTop 10 words:")
+for word, freq in counts.most_common(10):
+    print(f"{word}: {freq}")
+from collections import Counter
+import re
+
+filename = input("Enter the path to a text file: ")
+
+# open the file and read all text
+with open(filename, "r", encoding="utf-8") as f:
+    text = f.read().lower()
+
+# strip punctuation and split into words
+words = re.findall(r"[a-z']+", text)   # keep letters and apostrophes
+
+# count the words
+counts = Counter(words)
+
+# show the 10 most common
+print("\nTop 10 words:")
+for word, freq in counts.most_common(10):
+    print(f"{word}: {freq}")
+from collections import Counter
+import re
+
+filename = input("Enter the path to a text file: ")
+
+# open the file and read all text
+with open(filename, "r", encoding="utf-8") as f:
+    text = f.read().lower()
+
+# strip punctuation and split into words
+words = re.findall(r"[a-z']+", text)   # keep letters and apostrophes
+
+# count the words
+counts = Counter(words)
+
+# show the 10 most common
+print("\nTop 10 words:")
+for word, freq in counts.most_common(10):
+    print(f"{word}: {freq}")
+from collections import Counter
+import re
+
+filename = input("Enter the path to a text file: ")
+
+# open the file and read all text
+with open(filename, "r", encoding="utf-8") as f:
+    text = f.read().lower()
+
+# strip punctuation and split into words
+words = re.findall(r"[a-z']+", text)   # keep letters and apostrophes
+
+# count the words
+counts = Counter(words)
+
+# show the 10 most common
+print("\nTop 10 words:")
+for word, freq in counts.most_common(10):
+    print(f"{word}: {freq}")
+from collections import Counter
+import re
+
+filename = input("Enter the path to a text file: ")
+
+# open the file and read all text
+with open(filename, "r", encoding="utf-8") as f:
+    text = f.read().lower()
+
+# strip punctuation and split into words
+words = re.findall(r"[a-z']+", text)   # keep letters and apostrophes
+
+# count the words
+counts = Counter(words)
+
+# show the 10 most common
+print("\nTop 10 words:")
+for word, freq in counts.most_common(10):
+    print(f"{word}: {freq}")
+from collections import Counter
+import re
+
+filename = input("Enter the path to a text file: ")
+
+# open the file and read all text
+with open(filename, "r", encoding="utf-8") as f:
+    text = f.read().lower()
+
+# strip punctuation and split into words
+words = re.findall(r"[a-z']+", text)   # keep letters and apostrophes
+
+# count the words
+counts = Counter(words)
+
+# show the 10 most common
+print("\nTop 10 words:")
+for word, freq in counts.most_common(10):
+    print(f"{word}: {freq}")
